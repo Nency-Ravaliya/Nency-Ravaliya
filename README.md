@@ -21,7 +21,7 @@
   <a href="https://medium.com/@ravaliyanensi">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
   </a>
-    <a href="https://nensiportfolio.yatricloud.com/">
+    <a href="https://nensi.yatricloud.com/">
     <img src="https://img.shields.io/badge/Portfolio-ff4828?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
