@@ -1,7 +1,7 @@
 <!-- ===================== HERO SECTION ===================== -->
 
 <p align="center">
-  <img src="./assets/b5.png" width="100%" alt="Nensi Ravaliya - Personal Brand Banner"/>
+  <img src="./assets/g2.png" width="100%" alt="Nensi Ravaliya - Personal Brand Banner"/>
 </p>
 
 <h1 align="center">
