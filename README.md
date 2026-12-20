@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/g2.png" width="100%" alt="Nensi Ravaliya"/>
+  <img src="./assets/ghub.png" width="100%" alt="Nensi Ravaliya"/>
 </p>
 
 <h1 align="center">Hi, I'm Nensi Ravaliya 👋</h1>
