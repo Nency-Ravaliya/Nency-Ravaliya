@@ -94,6 +94,29 @@ View verified badges on [Credly](https://www.credly.com/users/nensi-ravaliya).
   <img src="https://komarev.com/ghpvc/?username=Nency-Ravaliya&style=flat-square&color=6C35DE" alt="Profile views" />
 </p>
 
+## Featured Projects
+
+A few public repositories that highlight my hands-on work across cloud, DevOps, containers, and automation.
+
+<p align="center">
+  <a href="https://github.com/Nency-Ravaliya/DevSecOps-Multi-Cloud">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=DevSecOps-Multi-Cloud&hide_border=true" alt="DevSecOps Multi-Cloud project" />
+  </a>
+  <a href="https://github.com/Nency-Ravaliya/nodejs-advanced-k8s-project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=nodejs-advanced-k8s-project&hide_border=true" alt="Advanced Kubernetes project" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Nency-Ravaliya/docker-dotnet-aks-azure-devops">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=docker-dotnet-aks-azure-devops&hide_border=true" alt="Docker, AKS and Azure DevOps project" />
+  </a>
+  <a href="https://github.com/Nency-Ravaliya/terraform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=terraform&hide_border=true" alt="Terraform projects" />
+  </a>
+</p>
+
+[Explore all my public repositories »](https://github.com/Nency-Ravaliya?tab=repositories)
+
 ## Learn With Me
 
 I share practical, hands-on content around:
