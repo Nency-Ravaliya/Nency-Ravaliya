@@ -13,6 +13,7 @@
   <a href="https://www.youtube.com/@nensi1107?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.linkedin.com/in/nencyravaliya28/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://nensiravaliya.com"><img src="https://img.shields.io/badge/Portfolio-Visit-6C35DE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://star1107.substack.com/"><img src="https://img.shields.io/badge/Substack-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
 </p>
 
 <p align="center">
@@ -141,6 +142,7 @@ I'm open to **technical speaking, workshops, training opportunities, and collabo
 - LinkedIn: [linkedin.com/in/nencyravaliya28](https://www.linkedin.com/in/nencyravaliya28/)
 - Portfolio: [nensiravaliya.com](https://nensiravaliya.com)
 - YouTube: [@nensi1107](https://www.youtube.com/@nensi1107)
+- Substack: [star1107.substack.com](https://star1107.substack.com/)
 - Email: Reach me through my website or LinkedIn.
 
 ---
