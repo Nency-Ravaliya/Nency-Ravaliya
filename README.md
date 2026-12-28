@@ -1,81 +1,121 @@
 <p align="center">
-  <img src="./assets/ghub.png" width="100%" alt="Nensi Ravaliya"/>
+  <img src="./assets/ghub.png" width="100%" alt="Nensi Ravaliya" />
 </p>
 
 <h1 align="center">Hi, I'm Nensi Ravaliya 👋</h1>
-
-<h3 align="center">DevSecOps Engineer · Educator · Speaker</h3>
+<h3 align="center">DevSecOps Engineer | Cloud & AI Educator | Technical Speaker</h3>
 
 <p align="center">
-  <b>Cloud · DevSecOps · Agentic AI</b><br/>
-  Learn. Build. Teach.
+  Building secure cloud platforms, automating delivery pipelines, and making complex technology easier to learn.
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@nensi1107?sub_confirmation=1">
-    <img src="https://img.shields.io/badge/Watch_me_build_on_YouTube-Nensi_Ravaliya-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
+  <a href="https://www.youtube.com/@nensi1107?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/nencyravaliya28/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://nensiravaliya.com"><img src="https://img.shields.io/badge/Portfolio-Visit-6C35DE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
-  🎬 <a href="https://www.youtube.com/@nensi1107/shorts">Watch my latest Shorts</a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nencyravaliya28/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/nensiravaliya"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://x.com/NencyRavaliya"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://medium.com/@ravaliyanensi"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://nensiravaliya.com"><img src="https://img.shields.io/badge/Website-6C35DE?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.instagram.com/nensiravaliya">Instagram</a> •
+  <a href="https://x.com/NencyRavaliya">X</a> •
+  <a href="https://medium.com/@ravaliyanensi">Medium</a> •
+  <a href="https://www.youtube.com/@nensi1107/shorts">YouTube Shorts</a>
 </p>
 
 ---
 
-## 👩🏻‍💻 About me
+## About Me
 
-I'm a DevSecOps engineer who loves cloud-native tech, security automation and Agentic AI. I'm also a technical educator and speaker. I'm now building my **own YouTube channel** to document what I learn, build and teach in public.
+I'm a **DevSecOps Engineer, cloud educator, and technical speaker** passionate about cloud-native engineering, security automation, and practical AI.
 
-- ☁️ **AWS Community Builder**
-- 🎤 **Speaker:** Cloud, DevOps, Security and AI
-- 👩🏻‍🏫 **Educator:** technical trainer and course instructor
-- 🌐 **Website:** [nensiravaliya.com](https://nensiravaliya.com)
+I enjoy turning real-world engineering challenges into reusable solutions, hands-on labs, and learning experiences that help others grow.
 
-## 🚀 What I work on
+- ☁️ Cloud: AWS, Microsoft Azure, and Google Cloud
+- 🔐 Security: DevSecOps, software supply-chain security, SBOM/CBOM, and automation
+- ⚙️ Engineering: CI/CD, Infrastructure as Code, containers, and Kubernetes
+- 🤖 AI: Generative AI, Agentic AI, and workflow automation
+- 🎤 Community: Technical sessions, workshops, and conference speaking
+- 🎥 Creator: Practical tutorials and career-focused content on [YouTube](https://www.youtube.com/@nensi1107)
 
-| Focus | Topics |
+## What I Build
+
+| Area | Focus |
 |---|---|
-| ☁️ Cloud | AWS, Azure, GCP |
-| 🔐 DevSecOps | Secure CI/CD, SBOM and CBOM, security automation |
-| ⚙️ DevOps | GitHub Actions, GitOps, Terraform, Ansible |
-| 📦 Containers | Docker, Kubernetes, Helm |
-| 🤖 Agentic AI | Building and securing AI agents and automation |
+| Cloud & Platform Engineering | AWS, Azure, GCP, cloud architecture |
+| DevSecOps & Supply Chain Security | Secure CI/CD, SBOM, CBOM, vulnerability automation |
+| DevOps & Automation | GitHub Actions, Jenkins, Azure DevOps, Terraform, Ansible |
+| Containers & Orchestration | Docker, Kubernetes, Helm |
+| AI & Automation | Generative AI, Agentic AI, Python-based automation |
+| Teaching & Community | Technical training, workshops, demos, and speaking |
 
-## 🎥 On my YouTube channel
+## Tech Stack
 
-Practical, hands-on videos on AWS and Azure, DevOps and DevSecOps, Kubernetes, Infrastructure as Code, cloud security, Agentic AI, interview prep and career guidance.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,java,aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions,git,linux,postgres,mysql,mongodb,flask,fastapi,react,nodejs&perline=7" alt="Technology stack" />
+</p>
 
-👉 **[Subscribe to Nensi Ravaliya](https://www.youtube.com/@nensi1107?sub_confirmation=1)**
+<p align="center">
+  <img src="https://img.shields.io/badge/DevSecOps-0A7B83?style=flat-square" alt="DevSecOps" />
+  <img src="https://img.shields.io/badge/SBOM%20%2F%20CBOM-34495E?style=flat-square" alt="SBOM and CBOM" />
+  <img src="https://img.shields.io/badge/CI%2FCD-6C35DE?style=flat-square" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=flat-square" alt="Generative AI" />
+</p>
 
-## 🎓 Certifications
+## Certifications
 
-**Azure:** [AZ-900](https://learn.microsoft.com/api/credentials/share/en-us/NensiRavaliya-0405/9DC2B1E87E64F153?sharingId=E61424E04CEC8F78) · [AZ-104](https://learn.microsoft.com/api/credentials/share/en-us/RavaliyaNensi-4062/9AE854F1BBDEBA68?sharingId=A2798E4D7514E179) · [AZ-400](https://learn.microsoft.com/api/credentials/share/en-us/RavaliyaNensi-4062/EF95D8A4378F7746?sharingId=A2798E4D7514E179) · [AZ-305](https://learn.microsoft.com/api/credentials/share/en-us/RavaliyaNensi-4062/922AC22A6D9136E4?sharingId=A2798E4D7514E179) · [AZ-500](https://learn.microsoft.com/api/credentials/share/en-us/RavaliyaNensi-4062/7D4DA7328D61D440?sharingId=A2798E4D7514E179) · AI-102
+- **Microsoft Azure:** AZ-900, AZ-104, AZ-305, AZ-400, AZ-500, AI-102
+- **Amazon Web Services:** Solutions Architect – Associate; Generative AI Developer – Professional
+- **GitHub:** GitHub Administration, GitHub Actions
+- **Salesforce:** AI Associate, AI Specialist
+- **Oracle:** OCI 2024 AI Foundations
 
-**AWS:** [Solutions Architect – Associate](https://www.credly.com/badges/57a1cad6-37d6-4ede-a741-48fbb6f12028/public_url)
+View verified badges on [Credly](https://www.credly.com/users/nensi-ravaliya).
 
-**GitHub:** [Administration](https://www.credly.com/badges/6b41acd1-102b-4cec-a838-d39d1588a9c6/public_url) · [Actions](https://www.credly.com/badges/4bcfb73e-05ff-4cc4-b1e9-c479eeb7ffe9/public_url)
+## GitHub Statistics
 
-**Others:** [Salesforce AI Associate](https://www.salesforce.com/trailblazer/nensiravaliya) · [Salesforce AI Specialist](https://www.salesforce.com/trailblazer/dfaqp9mzd2h1q91ljb) · [OCI 2024 AI Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=69313C350597911329E6329601321F5931EE5DAAB8F9B740896676607F06D136)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nency-Ravaliya&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Nensi's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nency-Ravaliya&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
+</p>
 
-## 🛠️ Tech I use
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nency-Ravaliya&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
-**Languages:** Python · Bash · Java
-**Cloud:** AWS · Azure · GCP
-**DevOps:** Docker · Kubernetes · Helm · Terraform · Ansible · GitHub Actions · Jenkins · Azure DevOps
-**Security:** SonarQube · GitHub Advanced Security · Linux hardening
-**Data and APIs:** PostgreSQL · MySQL · MongoDB · Flask · Node.js · React
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Nency-Ravaliya&theme=flat&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+</p>
 
-## 🤝 Let's connect
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nency-Ravaliya&style=flat-square&color=6C35DE" alt="Profile views" />
+</p>
 
-Open to speaking, workshops, training and collaborations in Cloud, DevSecOps and Agentic AI. Reach me through [LinkedIn](https://www.linkedin.com/in/nencyravaliya28/) or [nensiravaliya.com](https://nensiravaliya.com).
+## Learn With Me
 
-<p align="center"><b>Learn. Build. Teach. ⭐</b></p>
+I share practical, hands-on content around:
+
+- AWS, Azure, and cloud architecture
+- DevOps, DevSecOps, and CI/CD
+- Docker, Kubernetes, and Terraform
+- Cloud security and software supply-chain security
+- Generative AI, Agentic AI, and automation
+- Technical interview preparation and career growth
+
+<p align="center">
+  <a href="https://www.youtube.com/@nensi1107?sub_confirmation=1">
+    <img src="https://img.shields.io/badge/Subscribe_to_Nensi_Ravaliya-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube" />
+  </a>
+</p>
+
+## Let's Connect
+
+I'm open to **technical speaking, workshops, training opportunities, and collaborations** across Cloud, DevOps, DevSecOps, and AI.
+
+- LinkedIn: [linkedin.com/in/nencyravaliya28](https://www.linkedin.com/in/nencyravaliya28/)
+- Portfolio: [nensiravaliya.com](https://nensiravaliya.com)
+- YouTube: [@nensi1107](https://www.youtube.com/@nensi1107)
+- Email: Reach me through my website or LinkedIn.
+
+---
+
+<p align="center"><b>Learn. Build. Teach. Repeat.</b></p>
