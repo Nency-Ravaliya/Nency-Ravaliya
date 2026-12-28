@@ -71,7 +71,7 @@ I enjoy turning real-world engineering challenges into reusable solutions, hands
 
 View verified badges on [Credly](https://www.credly.com/users/nensi-ravaliya).
 
-## GitHub Statistics
+## GitHub Dashboard
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nency-Ravaliya&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Nensi's GitHub statistics" />
@@ -80,6 +80,10 @@ View verified badges on [Credly](https://www.credly.com/users/nensi-ravaliya).
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Nency-Ravaliya&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nency-Ravaliya&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
 
 <p align="center">
