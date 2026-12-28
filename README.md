@@ -74,8 +74,8 @@ View verified badges on [Credly](https://www.credly.com/users/nensi-ravaliya).
 ## GitHub Dashboard
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nency-Ravaliya&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Nensi's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nency-Ravaliya&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Nency-Ravaliya&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Nensi's GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nency-Ravaliya&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -100,18 +100,18 @@ A few public repositories that highlight my hands-on work across cloud, DevOps, 
 
 <p align="center">
   <a href="https://github.com/Nency-Ravaliya/DevSecOps-Multi-Cloud">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=DevSecOps-Multi-Cloud&hide_border=true" alt="DevSecOps Multi-Cloud project" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nency-Ravaliya&repo=DevSecOps-Multi-Cloud&hide_border=true" alt="DevSecOps Multi-Cloud project" />
   </a>
   <a href="https://github.com/Nency-Ravaliya/nodejs-advanced-k8s-project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=nodejs-advanced-k8s-project&hide_border=true" alt="Advanced Kubernetes project" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nency-Ravaliya&repo=nodejs-advanced-k8s-project&hide_border=true" alt="Advanced Kubernetes project" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/Nency-Ravaliya/docker-dotnet-aks-azure-devops">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=docker-dotnet-aks-azure-devops&hide_border=true" alt="Docker, AKS and Azure DevOps project" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nency-Ravaliya&repo=docker-dotnet-aks-azure-devops&hide_border=true" alt="Docker, AKS and Azure DevOps project" />
   </a>
   <a href="https://github.com/Nency-Ravaliya/terraform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nency-Ravaliya&repo=terraform&hide_border=true" alt="Terraform projects" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nency-Ravaliya&repo=terraform&hide_border=true" alt="Terraform projects" />
   </a>
 </p>
 
